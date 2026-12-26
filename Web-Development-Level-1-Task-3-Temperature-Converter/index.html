@@ -1,0 +1,132 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <meta name="description" content="Tempora is a simple and elegant temperature converter for Celsius, Fahrenheit and Kelvin.">
+
+    <title>Tempora | Temperature Converter</title>
+
+    <!-- Google Fonts -->
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+
+    <link href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600;700&family=Playfair+Display:wght@500;600;700&display=swap" rel="stylesheet">
+
+    <!-- CSS -->
+    <link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+
+    <main class="container">
+
+        <!-- Header -->
+        <header class="header">
+            <h1>tempora<span>.</span></h1>
+            <p>Temperature, made simple.</p>
+        </header>
+
+        <!-- Temperature Converter Card -->
+        <section class="converter">
+
+            <div class="card-heading">
+                <span class="eyebrow">TEMPERATURE CONVERTER</span>
+
+                <h2>Convert with ease.</h2>
+
+                <p>
+                    Enter a temperature and choose your units.
+                </p>
+            </div>
+
+            <!-- Temperature Input -->
+            <div class="input-group">
+                <label for="temperature">Temperature</label>
+
+                <input
+                    type="number"
+                    id="temperature"
+                    placeholder="Enter temperature"
+                    step="any"
+                    autocomplete="off"
+                >
+            </div>
+
+            <!-- Unit Selection -->
+            <div class="unit-row">
+
+                <div class="unit-group">
+                    <label for="fromUnit">From</label>
+
+                    <select id="fromUnit">
+                        <option value="C">Celsius (°C)</option>
+                        <option value="F">Fahrenheit (°F)</option>
+                        <option value="K">Kelvin (K)</option>
+                    </select>
+                </div>
+
+                <!-- Swap Units -->
+                <button
+                    type="button"
+                    id="swapBtn"
+                    aria-label="Swap temperature units"
+                    title="Swap units"
+                >
+                    ⇄
+                </button>
+
+                <div class="unit-group">
+                    <label for="toUnit">To</label>
+
+                    <select id="toUnit">
+                        <option value="F">Fahrenheit (°F)</option>
+                        <option value="C">Celsius (°C)</option>
+                        <option value="K">Kelvin (K)</option>
+                    </select>
+                </div>
+
+            </div>
+
+            <!-- Action Buttons -->
+            <div class="button-row">
+
+                <button type="button" id="convertBtn">
+                    Convert Temperature →
+                </button>
+
+                <button type="button" id="resetBtn">
+                    Reset Converter
+                </button>
+
+            </div>
+
+            <!-- Conversion Result -->
+            <div class="result-box" aria-live="polite">
+
+                <p class="result-label">Conversion Result</p>
+
+                <h2 id="result">--</h2>
+
+                <p id="resultDescription">
+                    Your result will appear here.
+                </p>
+
+            </div>
+
+        </section>
+
+        <!-- Footer -->
+        <footer class="footer">
+            <p>Designed with care · Tempora © 2026</p>
+        </footer>
+
+    </main>
+
+    <!-- JavaScript -->
+    <script src="script.js"></script>
+
+</body>
+</html>
